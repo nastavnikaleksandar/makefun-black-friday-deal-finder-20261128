@@ -1,0 +1,6 @@
+[
+  { "file": "1-board.png", "path": "#/", "viewport": { "width": 1280, "height": 1000 } },
+  { "file": "2-deals.png", "path": "#/", "viewport": { "width": 1280, "height": 1000 }, "scroll": "finder-title" },
+  { "file": "3-detail.png", "path": "#/deal/dyson-v9", "viewport": { "width": 1280, "height": 1000 } },
+  { "file": "4-mobile.png", "path": "#/", "viewport": { "width": 390, "height": 844 }, "scroll": "finder-title" }
+]
