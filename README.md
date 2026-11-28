@@ -1,5 +1,9 @@
 # DealScope — Black Friday Deal Finder
 
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/nastavnikaleksandar/makefun-black-friday-deal-finder-20261128/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/nastavnikaleksandar/makefun-black-friday-deal-finder-20261128/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+
 A static, offline-first board for comparing real Black Friday offers. DealScope keeps the product price, stated reference price, retailer, evidence source and last-check time together so a large discount is not automatically presented as a good deal.
 
 ## Features
